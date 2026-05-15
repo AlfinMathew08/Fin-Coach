@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinCoach</title>
+    <link rel = "stylesheet" href="styling.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/ logo45.png" class="logo">
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            <ul>
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+        </nav>
+    </div>
+</div>
+<!-- ...............about.................... -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/logo121.jpeg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About FinCoach</h1>
+                <p>FinCoach is an online tutoring platform focused on helping Plus One and Plus Two students succeed in commerce subjects. We specialize in subjects like Accountancy, Business Studies, and Economics, offering clear, structured lessons that match the school syllabus. Our experienced tutors are dedicated to building a strong foundation, boosting confidence, and guiding students to achieve excellent academic results—all from the comfort of their homes. At FinCoach, we make commerce simple, effective, and accessible.</p>
+            </div>
+        </div>
+    </div>
+</div> 
+<section class="courses-section" id="courses">
+    <h2 class="section-title">Courses Offered</h2>
+    <div class="courses-container">
+      
+      <div class="course-box accountancy">
+        <h3 class="course-title">Accountancy</h3>
+        <p class="course-description">
+            Learn the principles of accounting, financial statements, ledger entries, and analysis techniques essential for tracking business performance and decision-making.
+        </p>
+      </div>
+      
+      <div class="course-box business">
+        <h3 class="course-title">Business Studies</h3>
+        <p class="course-description">
+          Gain insights into the world of business including management principles, organizational structures, marketing, and finance, preparing you for entrepreneurship or corporate careers.
+        </p>
+      </div>
+      
+      <div class="course-box economics">
+        <h3 class="course-title">Economics</h3>  
+        <p class="course-description">
+           Understand how economies function, explore concepts like demand & supply, inflation, market structures, and develop analytical skills to evaluate real-world economic issues.
+
+        </p>
+      </div>
+    </div>
+</section>      
+<!-- .........................testimonials........................  -->
+<div class="testimonials-section" id="testimonials">
+    <h2>EXPERTS OPINION</h2>
+    <div class="testimonial-grid">  
+      <div class="testimonial">
+        <img src="images/IIM.png" alt="Student Photo">
+        <div class="testimonial-name">Sruthi Anish,<br>Chartered Accountant<br>AIR-9</div>
+        <div class="testimonial-text">"As a Chartered Accountant, I firmly believe that a strong foundation in accountancy is essential not only for aspiring professionals but also for anyone who wishes to understand the financial aspects of everyday life.Fin-coach is one  institution that offers online classes with the intention to make your foundation strong,which plays a vital role in shaping confident and competent future professionals. I truly believe it will make a significant difference in a student’s academic and professional journey "</div>
+      </div>
+      <div class="testimonial">
+        <img src="images/hilna.png" alt="Student Photo">
+        <div class="testimonial-name">Hilna Rajan <br>Chartered Accountant</div>
+        <div class="testimonial-text">"Fin-Coach is setting a new standard in commerce education by offering dedicated teaching, one-to-one learning, and personal attention to each student. Their commitment to making quality education both professional and affordable is truly commendable. A much-needed platform for Plus One and Plus Two commerce students—wishing the entire team great success in shaping bright futures!"</div>
+      </div>
+      <div class="testimonial">
+        <img src="images/renjith.png" alt="Student Photo">
+        <div class="testimonial-name">Ranjith Chandran <br>
+          Senior enterprise manager EITC</div>
+        <div class="testimonial-text">"In today's competitive world, Commerce is more than just a subject — it's the language of business and future success.
+          At Fin-Coach, we simplify complex concepts in Accountancy, Business Studies, Economics, and more, making learning interactive, practical, and result-oriented.
+          
+          Whether you're aiming for top grades, preparing for higher studies in finance and management, or simply want to understand the world of money — Fin-Coach is here to guide you, every step of the way."</div>
+      </div>
+    </div>
+  </div>
+  <!------------------contact------------>
+  <section class="contact-section" id="contact">
+    <div class="contact-container">
+      <div class="contact-left">
+        <h2>Contact Us</h2>
+        <p><i class="fas fa-phone-alt"></i> +91-9731609132</p>
+        <p><i class="fas fa-envelope"></i> fincoachofficial24@gmail.com</p>
+        <div class="social-links">
+          <a href="https://wa.me/918714342211" target="_blank">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+          </a>
+          <a href="https://instagram.com/fincoach.in" target="_blank">
+            <i class="fab fa-instagram"></i> @fincoach.in
+          </a>
+          <a href="https://linkedin.com/in/fincoachin" target="_blank">
+            <i class="fab fa-linkedin"></i> /in/fincoachin
+          </a>
+        </div>
+      </div>
+  
+      <div class="contact-right">
+        <h3>Enquiry Form</h3>
+        <form action="#" method="post">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+    <div class="copyright">
+        <p>©Alfin Mathew All Rights Reserved</p>
+      </div>
+  </section>
+  <script>
+    const toggleButton = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('nav ul');
+  
+    toggleButton.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>  
+</body>
+</html>  
